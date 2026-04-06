@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="Combat Sports Wear" content="Pugalist Wear" />
+    <title>The Pugalist Wear</title>
+  </head>
+  <body>
+    <!-- SITE 2: build everything yourself -->
+     <header>
+      <h1>The Pugalist Wear</h1>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+     </header>
+     <main>
+      <section>
+        <h2>Welcome to The Pugalist Wear</h2>
+        <p>The Pugalist Wear is a brand that sells stylish and comfortable clothing for men and women.</P>
+      </section>
+
+      <section>
+        <h2>Featured Products</h2>
+        <article>
+          <h3>Product 1 name</h3>
+          <p>Product 1 description</p>
+          <img src="product1.jpg" alt="navy shorts whiterope belt">
+          <p>product 1 price</p>
+        </article>
+        <article>
+          <h3>Product 2 name</h3>
+          <p>Product 2 description</p>
+          <img src="product2.jpg" alt="red shorts Bronzerope belt">
+          <p>Product 2 price</p>
+        </article>
+        <article>
+          <h3>Product 3 name</h3>
+          <p>Product 3 description</p>
+          <img src="product3.jpg" alt="green shorts orange rope belt">
+          <p>Product 3 price</p>
+        </article>
+      </section>
+      <section>
+        <h2>featured athletes</h2>
+        <form method="get" action="">
+          <label for="name" aria-label="Name">Name</label>
+          <input type="text" id="name" name="name" minlength="3" maxlength="30" required>
+
+          <label for="email" aria-label="Email" aria-required="true" aria-invalid="false" >Email</label>
+          <input type="email" id="email" name="email">
+
+          <fieldset>
+            <legend>Gender</legend>
+            <label for="male" aria-label="Male" aria-required="true">Male</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="female" aria-label="Female" aria-required="true" aria-invalid="false" >Female</label>
+            <input type="radio" id="female" name="gender" value="female">
+          </fieldset>
+         
+          <fieldset>
+            <legend>Size</legend>
+            <label for="small" aria-label="Small">Small</label>
+            <input type="radio" id="small" name="size" value="small">
+            <label for="medium" aria-label="Medium" aria-required="true">Medium</label>
+            <input type="radio" id="medium" name="size" value="medium">
+            <label for="large" aria-label="Large" aria-required="true">Large</label>
+            <input type="radio" id="large" name="size" value="large">
+          </fieldset>
+
+
+          <button type="submit">Submit</button>
+
+        </form>
+      </section>
+     </main>
+  </body>
+</html>
+
